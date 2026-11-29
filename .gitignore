@@ -1,0 +1,30 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- PyInstaller 构建产物 ----
+# 源码仓库不收录 exe：体积大且可由 build.bat 随时重新生成。
+# 发布给最终用户时请把 dist\盲水印工具.exe 作为附件上传到 GitHub Releases。
+build/
+dist/
+
+# ---- 测试样例图 ----
+# 合成样例由 tests/make_samples.py 生成，不提交二进制。
+tests/samples/
+
+# ---- 编辑器 / IDE ----
+.vscode/
+.idea/
+*.swp
+
+# ---- 操作系统 ----
+Thumbs.db
+Desktop.ini
+.DS_Store

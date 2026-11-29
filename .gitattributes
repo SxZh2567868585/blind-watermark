@@ -1,0 +1,8 @@
+# 文本文件统一按 LF 入库；Windows 批处理必须保持 CRLF（cmd.exe 对纯 LF 的标签/跳转有怪癖）
+* text=auto
+*.bat text eol=crlf
+
+# 二进制资源
+*.png binary
+*.ico binary
+*.exe binary

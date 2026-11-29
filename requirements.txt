@@ -1,0 +1,9 @@
+# 运行依赖（Python 3.10+，开发验证环境：3.13）
+# 算法层只用 NumPy；图像编解码用 OpenCV（headless 版无 Qt 依赖，避免与 PySide6 的
+# Qt 插件目录冲突，打包体积也更小；接口与非 headless 版完全一致）。
+numpy>=1.26,<3
+opencv-python-headless>=4.8
+PySide6-Essentials>=6.5,<7
+
+# 打包依赖（仅构建 exe 时需要）
+pyinstaller>=6.10
