@@ -45,7 +45,7 @@
 
 ### 1. 运行源码
 ```bat
-git clone https://github.com/SxZh2567868855/blind-watermark.git
+git clone https://github.com/SxZh2567868585/blind-watermark.git
 cd blind-watermark
 python -m pip install -r requirements.txt
 run.bat
